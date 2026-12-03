@@ -21,6 +21,8 @@ the mistakes that stop a reply from ever reaching the sender.
 
 ## Getting started
 
+You need Node.js 18.18+, 20.9+ or 21.1+ (the floor ESLint 9 sets). With nvm, `nvm use` picks up the version from `.nvmrc`.
+
 ```bash
 npm install
 npm run dev
